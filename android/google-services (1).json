@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "579392123881",
+    "project_id": "aquaflow-4512d",
+    "storage_bucket": "aquaflow-4512d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579392123881:android:443c7a0113ca5538b3d178",
+        "android_client_info": {
+          "package_name": "com.example.agua_mana_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "579392123881-2c1j3r6j9j7d1qes1gpmc1pve8j4a2j2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZFY5XPezxbg-CEUFdF-JyamDiyIM8_-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "579392123881-2c1j3r6j9j7d1qes1gpmc1pve8j4a2j2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "579392123881-0ecqi9ficp1ahpqj9vhdo7necnlh9vrk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aguaManaApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579392123881:android:78155786a86e2f52b3d178",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "579392123881-2c1j3r6j9j7d1qes1gpmc1pve8j4a2j2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZFY5XPezxbg-CEUFdF-JyamDiyIM8_-k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "579392123881-2c1j3r6j9j7d1qes1gpmc1pve8j4a2j2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "579392123881-0ecqi9ficp1ahpqj9vhdo7necnlh9vrk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.aguaManaApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
